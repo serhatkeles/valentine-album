@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #5b2d40;
+  background: #f7ebe7;
+  --radius-shell: 2rem;
+  --radius-panel: 1.75rem;
+  --radius-card: 1.45rem;
+  --radius-soft: 1.2rem;
+  --radius-pill: 999px;
+  --radius-polaroid: 0.18rem;
+  --radius-media: 0.28rem;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.9), transparent 35%),
+    linear-gradient(180deg, #fff7f3 0%, #f8ebe7 28%, #f1dde3 100%);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Newsreader", serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  body {
+    @apply overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .hero-title {
+    font-variant-numeric: lining-nums tabular-nums;
+    text-wrap: balance;
+  }
+
+  .radius-shell {
+    border-radius: var(--radius-shell);
+  }
+
+  .radius-panel {
+    border-radius: var(--radius-panel);
+  }
+
+  .radius-card {
+    border-radius: var(--radius-card);
+  }
+
+  .radius-soft {
+    border-radius: var(--radius-soft);
+  }
+
+  .radius-pill {
+    border-radius: var(--radius-pill);
+  }
+
+  .radius-polaroid {
+    border-radius: var(--radius-polaroid);
+  }
+
+  .radius-media {
+    border-radius: var(--radius-media);
+  }
+
+  .clip-panel {
+    clip-path: inset(0 round var(--radius-panel));
+  }
+
+  .clip-card {
+    clip-path: inset(0 round var(--radius-card));
+  }
+
+  .clip-pill {
+    clip-path: inset(0 round var(--radius-pill));
+  }
+}
